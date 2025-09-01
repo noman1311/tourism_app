@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.Blend?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="700.0" stylesheets="@styles/styles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tour_project.UserSignupController">
+   <left>
+      <AnchorPane fx:id="rootPane2" prefHeight="500.0" prefWidth="222.0" style="-fx-background-color: #f7f7a3;" BorderPane.alignment="CENTER">
+         <children>
+            <ImageView fitHeight="181.0" fitWidth="251.0" layoutX="-25.0" layoutY="150.0" pickOnBounds="true">
+               <image>
+                  <Image url="@go_travel.jpg" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+   </left>
+   <center>
+      <AnchorPane fx:id="rootPane" prefHeight="500.0" prefWidth="450.0" BorderPane.alignment="CENTER">
+         <children>
+            <Text layoutX="150.0" layoutY="40.0" styleClass="header-text" text="Create an Account" />
+
+            <!-- Full Name -->
+            <TextField fx:id="full_name" layoutX="160.0" layoutY="80.0" promptText="Enter your full name" />
+            <FontAwesomeIcon glyphName="USER" layoutX="20.0" layoutY="100.0" size="1.5em" />
+            <Label layoutX="60.0" layoutY="85.0" text="Full Name" />
+
+            <!-- Username -->
+            <TextField fx:id="username" layoutX="160.0" layoutY="130.0" promptText="Enter your username" />
+            <FontAwesomeIcon glyphName="USER" layoutX="20.0" layoutY="150.0" size="1.5em" />
+            <Label layoutX="60.0" layoutY="135.0" text="Username" />
+
+            <!-- Email -->
+            <TextField fx:id="email" layoutX="160.0" layoutY="180.0" promptText="Enter your email" />
+            <FontAwesomeIcon glyphName="ENVELOPE" layoutX="20.0" layoutY="200.0" size="1.5em" />
+            <Label layoutX="60.0" layoutY="185.0" text="Email" />
+
+            <!-- Address -->
+            <TextField fx:id="address" layoutX="160.0" layoutY="230.0" promptText="Enter your address" />
+            <FontAwesomeIcon glyphName="MAP_MARKER" layoutX="20.0" layoutY="250.0" size="1.5em" />
+            <Label layoutX="60.0" layoutY="235.0" text="Address" />
+
+            <!-- Contact Number -->
+            <TextField fx:id="contact" layoutX="160.0" layoutY="280.0" promptText="Enter your contact number" />
+            <FontAwesomeIcon glyphName="PHONE" layoutX="20.0" layoutY="300.0" size="1.5em" />
+            <Label layoutX="60.0" layoutY="285.0" text="Contact Number" />
+
+            <!-- Password -->
+            <PasswordField fx:id="password" layoutX="160.0" layoutY="330.0" promptText="Enter your password" />
+            <FontAwesomeIcon glyphName="KEY" layoutX="20.0" layoutY="350.0" size="1.5em" />
+            <Label layoutX="60.0" layoutY="335.0" text="Password" />
+
+            <!-- Confirm Password -->
+            <PasswordField fx:id="confirm_password" layoutX="160.0" layoutY="380.0" promptText="Confirm your password" />
+            <FontAwesomeIcon glyphName="LOCK" layoutX="20.0" layoutY="400.0" size="1.5em" />
+            <Label layoutX="60.0" layoutY="385.0" text="Confirm Password" />
+
+            <!-- Buttons -->
+            <Button fx:id="signup_button" layoutX="90.0" layoutY="430.0" onAction="#handleSignUp" styleClass="primary-button" text="Sign up" />
+            <Button fx:id="already_signed_in" layoutX="225.0" layoutY="431.0" onAction="#handleAlreadySignedIn" styleClass="secondary-button" text="Already have an account? Login" />
+         </children>
+         <effect>
+            <Blend />
+         </effect>
+      </AnchorPane>
+   </center>
+</BorderPane>

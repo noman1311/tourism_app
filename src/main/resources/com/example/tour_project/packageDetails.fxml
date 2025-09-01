@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ButtonBar?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tour_project.PackageDetailsController">
+    <VBox alignment="CENTER" spacing="15" layoutX="50.0" layoutY="20.0" prefWidth="500.0">
+        <!-- Title -->
+        <Label fx:id="titleLabel" style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #333;" />
+
+        <!-- Description -->
+        <Text fx:id="descriptionText" wrappingWidth="400" style="-fx-font-size: 14px; -fx-text-fill: #555;" />
+
+        <!-- Days and Vehicles -->
+        <VBox alignment="CENTER" spacing="5">
+            <Label fx:id="daysLabel" style="-fx-font-size: 14px;" />
+            <Label fx:id="vehiclesLabel" style="-fx-font-size: 14px;" />
+        </VBox>
+
+        <!-- Images -->
+        <ScrollPane fitToWidth="true" style="-fx-border-color: transparent;">
+            <HBox fx:id="imageContainer" alignment="CENTER" spacing="10">
+                <!-- Dynamically loaded images will be added here -->
+            </HBox>
+        </ScrollPane>
+
+        <!-- Book Now Button -->
+        <ButtonBar>
+            <buttons>
+                <Button mnemonicParsing="false" onAction="#handleBookNow" prefHeight="40.0" prefWidth="200.0"
+                        style="-fx-background-color: #fbff07; -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #0813ff;"
+                        text="Book Now" />
+            </buttons>
+        </ButtonBar>
+    </VBox>
+</AnchorPane>
